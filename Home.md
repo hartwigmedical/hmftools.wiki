@@ -1,1 +1,1 @@
-Home page
+[What's new](https://github.com/hartwigmedical/hmftools/wiki/What's-new)
